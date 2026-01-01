@@ -1,0 +1,16 @@
+[
+{
+  "modid": "customxp",
+  "name": "Custom XP",
+  "description": "Custom XP to nick ur information",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["ExampleDude"],
+  "credits": "The Forge and FML guys, for making this example",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
